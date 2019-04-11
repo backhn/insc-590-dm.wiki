@@ -1,0 +1,3 @@
+The Library Instructor Self-Reflection project is an assessment project to encourage and incorporate the practice of active self-reflection before, during, and after teaching an instruction session, workshop, or tour.  No matter the interaction, a librarian must remain self-aware to then improve their service in the future.
+
+The selfreflection_20190409_fabricated.xlsx file is a fabricated data set created for the purpose of use for the Data Management project.  The data was created from a fake survey that was filled and submitted repeatedly for the purpose of creating a data file that could be uploaded to the GitHub interface.  Overall, GitHub is a simple and straightforward interface to become familiar with.
